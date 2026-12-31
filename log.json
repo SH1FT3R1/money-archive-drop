@@ -48,7 +48,7 @@
     "date": "2026-12-31",
     "topic": "H: the blank canvases (museum lent cash, got two empty frames)",
     "lane": "TRICK",
-    "status": "vidIQ draft (private), video imported; not yet sent to YouTube because vidIQ asks for confirmation",
+    "status": "rejected by Adham (boring, hard to understand); not posted, vidIQ draft unused",
     "title": "The Museum Paid for a Painting. It Was Blank.",
     "length_seconds": 51,
     "vidiq_post_id": "02fd450a-eb97-4b15-810e-27b000786af4",
@@ -59,5 +59,18 @@
     "final_score": 15,
     "prediction": "12% chance of 10k views (a guess)",
     "script_change": "'He'd spent it on groceries and bills' had one source only; now 'Besides, he said, the job would have cost him money.' Voice speed 1.0."
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "Victor Lustig: money box, fake dollars, window-cleaner jail escape",
+    "lane": "TRICK",
+    "status": "private vidIQ draft, waiting for Adham's yes",
+    "title": "He Escaped Jail by Cleaning the Windows",
+    "length_seconds": 56,
+    "vidiq_post_id": "40c46dc2-302d-4735-a0d3-f34476f18e52",
+    "vidiq_revision": "aef786e8",
+    "vidiq_upload_id": "1a1e4db5-44ba-4445-b1e6-5c03a26c02d5",
+    "hook": "This man is escaping from jail, and everyone thinks he's cleaning the windows.",
+    "note": "topic type requested by Adham: scams, escapes, laundering"
   }
 ]
